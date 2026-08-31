@@ -10,7 +10,8 @@ I build products and experiments that explore how AI systems move from models in
 - ⚙️ [**FDEOS**](https://github.com/durgendra/fdeos) — AI-native workspace demo for forward-deployed engineering and customer operations.
 - 🛩️ [**Drone Design**](https://dronedesign.netlify.app) — AI-assisted drone design and configuration exploration
 - 📡 [**Orbital Compute Research**](https://durgendra.substack.com/p/which-workloads-belong-in-orbit) — Workload placement, EO preprocessing, and space-based AI
-- 🤖 **Edge AI Projects** — Vision, devices, GPUs, inference, and hardware-software integration
+- 🤖 [**AI app for keeping kids engaged. Teach kids using AI**](https://durgendra.substack.com/p/ai-app-for-keeping-kids-engaged)
+- 🛩️ [**How I built a Drone from Scratch?**](https://durgendra.substack.com/p/how-i-built-a-drone-from-scratch) — Pixhawk flight controller, Raspberry Pi
 
 ## Projects
 
@@ -47,7 +48,7 @@ A selection of earlier experiments in web applications, APIs, React, Python, and
 ## What I'm Working On
 
 - AI deployment decision systems
-- Edge inference and constrained compute
+- Edge AI Projects - Vision, devices, GPUs, inference, and hardware-software integration
 - Agent-driven experimentation workflows
 - Space-based and orbital edge computing
 - Converting events into human readable glyphs
@@ -58,12 +59,12 @@ A selection of earlier experiments in web applications, APIs, React, Python, and
 `MongoDB` `LLMs` `Computer Vision` `Edge AI` `NVIDIA`  
 `Docker` `Android` `Distributed Systems`
 
-## Selected Research & Writing
+## Selected Writing
 
 - [**Which Workloads Belong in Orbit?**](https://durgendra.substack.com/p/which-workloads-belong-in-orbit)
-- **AI Inference at the Edge of Orbit**
-- AI deployment qualification and benchmarking
-- Semantic data reduction for constrained networks
+- [**DroneDesignAI: From Mission Requirements to Build-Ready UAV Decisions in Minutes**](https://dronedesign.netlify.app)
+- [**3D Printing**](https://durgendra.substack.com/p/3d-printing)
+- [**AI app for keeping kids engaged. Teach kids using AI**](https://durgendra.substack.com/p/ai-app-for-keeping-kids-engaged)
 
 ## Philosophy
 
