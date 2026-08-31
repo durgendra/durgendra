@@ -7,7 +7,7 @@ I build products and experiments that explore how AI systems move from models in
 ## Start Here
 
 - 🧠 [**PM Decision Cockpit**](https://github.com/durgendra/PMDecisionCockpit) — AI-powered evaluation and decision-support tooling for product and deployment decisions
-- ⚙️ [**FDEOS**](https://github.com/durgendra/fdeos) — Experiments around distributed AI execution and deployment
+- ⚙️ [**FDEOS**](https://github.com/durgendra/fdeos) — AI-native workspace demo for forward-deployed engineering and customer operations.
 - 🛩️ [**Drone Design**](https://dronedesign.netlify.app) — AI-assisted drone design and configuration exploration
 - 📡 [**Orbital Compute Research**](https://durgendra.substack.com/p/which-workloads-belong-in-orbit) — Workload placement, EO preprocessing, and space-based AI
 - 🤖 **Edge AI Projects** — Vision, devices, GPUs, inference, and hardware-software integration
@@ -21,7 +21,7 @@ I build products and experiments that explore how AI systems move from models in
 
 ### Edge & Distributed AI
 
-- [**FDEOS**](https://github.com/durgendra/fdeos) — Distributed execution and deployment experimentation
+- [**FDEOS**](https://github.com/durgendra/fdeos) — AI-native workspace demo for forward-deployed engineering and customer operations.
 - [**SourceDeck**](https://github.com/durgendra/Sourcedeck) — Data and workflow tooling
 - [**SourceLink**](https://github.com/durgendra/sourcelink) — Application integration experiments
 
